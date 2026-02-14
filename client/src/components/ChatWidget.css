@@ -1,0 +1,170 @@
+.chat-widget {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 1000;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+}
+
+.chat-toggle {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #32d4ff, #7f5dff);
+    border: none;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    color: white;
+    transition: transform 0.2s;
+}
+
+.chat-toggle:hover {
+    transform: scale(1.05);
+}
+
+.chat-window {
+    width: 350px;
+    height: 500px;
+    background: rgba(15, 23, 42, 0.95);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 18px;
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+    overflow: hidden;
+}
+
+.chat-header {
+    padding: 16px;
+    background: linear-gradient(135deg, rgba(50, 212, 255, 0.1), rgba(127, 93, 255, 0.1));
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.chat-header-title {
+    font-weight: 600;
+    color: #fff;
+    font-size: 15px;
+}
+
+.chat-header-status {
+    font-size: 11px;
+    color: #4ade80;
+}
+
+.chat-messages {
+    flex: 1;
+    padding: 16px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.message {
+    max-width: 80%;
+    padding: 10px 14px;
+    border-radius: 14px;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.message.user {
+    align-self: flex-end;
+    background: linear-gradient(135deg, #32d4ff, #7f5dff);
+    color: #020617;
+    border-bottom-right-radius: 4px;
+}
+
+.message.bot {
+    align-self: flex-start;
+    background: rgba(255, 255, 255, 0.1);
+    color: #fff;
+    border-bottom-left-radius: 4px;
+}
+
+.chat-input-area {
+    padding: 16px;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+    display: flex;
+    gap: 10px;
+}
+
+.chat-input {
+    flex: 1;
+    background: rgba(0, 0, 0, 0.3);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 99px;
+    padding: 10px 16px;
+    color: #fff;
+    font-family: inherit;
+    outline: none;
+}
+
+.chat-input:focus {
+    border-color: #32d4ff;
+}
+
+.chat-send {
+    background: transparent;
+    border: none;
+    color: #32d4ff;
+    cursor: pointer;
+    padding: 0 8px;
+}
+
+.doctor-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-top: 8px;
+    width: 100%;
+}
+
+.doctor-card {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.doctor-name {
+    font-size: 13px;
+    font-weight: 600;
+    color: #fff;
+}
+
+.doctor-availability {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.time-slot {
+    font-size: 11px;
+    padding: 4px 8px;
+    border-radius: 6px;
+    background: rgba(50, 212, 255, 0.1);
+    color: #32d4ff;
+    border: 1px solid rgba(50, 212, 255, 0.2);
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.time-slot:hover {
+    background: #32d4ff;
+    color: #000;
+}
